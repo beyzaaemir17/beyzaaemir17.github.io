@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f19">
+  <meta name="description" content="Mobil Uygulama Tabanlı Görüntü İşleme ve Optik Karakter Tanıma ile Gıda Ürünlerinde İçerik Analizi">
+  <title>OCR Destekli Paket İçerik Analizi | Beyzanur Emir</title>
+
+  <link rel="icon" type="image/png" href="assets/logo1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+</head>
+
+<body class="inner-body">
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="Beyzanur Emir ana sayfa">
+        <img src="assets/logo1.png" alt="Beyzanur Emir logosu" width="54" height="54">
+      </a>
+
+      <button class="navbar__toggle" id="menuToggle" type="button"
+              aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="menu">
+        <span class="navbar__bar"></span>
+        <span class="navbar__bar"></span>
+        <span class="navbar__bar"></span>
+      </button>
+
+      <nav class="navbar__menu" id="menu" aria-label="Ana menü">
+        <a href="about.html">Hakkımızda</a>
+        <a href="projects.html">Projeler</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="inner-page-main">
+    <article class="project-detail">
+
+      <a class="project-back" href="projects.html">
+        <i data-lucide="arrow-left"></i>
+        Tüm projelere dön
+      </a>
+
+      <!-- PROJE BAŞLIĞI VE GÖRSELLER -->
+      <section class="project-hero-grid">
+
+        <div class="project-copy">
+          <span class="project-eyebrow">
+            Mobil Uygulama · OCR · Görüntü İşleme
+          </span>
+
+          <h1 class="project-title">
+            Mobil Uygulama Tabanlı Görüntü İşleme ve Optik Karakter Tanıma ile Gıda Ürünlerinde İçerik Analizi
+          </h1>
+
+          <p class="project-summary">
+            Flutter ile geliştirilen bu mobil uygulama, paketli gıda ürünlerinin içerik etiketlerini, yumurta üretim kodlarını ve son tüketim tarihlerini görüntü işleme ve OCR teknolojileriyle analiz eder. Google ML Kit kullanılarak görsellerden otomatik metin çıkarımı gerçekleştirilir; ürünlerdeki katkı maddeleri, tercih edilmeyen bileşenler ve üretim bilgileri tespit edilerek kullanıcıya sunulur. Firebase altyapısıyla desteklenen uygulama, tüketicilerin ürün bilgilerine hızlıca ulaşmasını ve daha bilinçli tüketim kararları vermesini amaçlar.
+          </p>
+
+          <div class="project-actions">
+            
+
+            <a class="project-action project-action--primary" href="projects.html">
+              <i data-lucide="layers"></i>
+              Diğer Projeler
+            </a>
+          </div>
+        </div>
+
+        <!-- MOBİL UYGULAMA GÖRSEL SLIDER -->
+        <div class="project-gallery" aria-label="Mobil uygulama ekran görüntüleri">
+
+          <div class="gallery-viewport">
+            <div class="gallery-track">
+
+              <figure class="gallery-slide">
+                <img
+                  src="assets/images/mobil1.png"
+                  alt="OCR destekli gıda analiz mobil uygulaması birinci ekran görüntüsü">
+              </figure>
+
+              <figure class="gallery-slide">
+                <img
+                  src="assets/images/mobil2.png"
+                  alt="OCR destekli gıda analiz mobil uygulaması ikinci ekran görüntüsü">
+              </figure>
+
+            </div>
+          </div>
+
+          <div class="gallery-controls">
+            <button class="gallery-button" id="galleryPrev"
+                    type="button" aria-label="Önceki görsel">
+              <i data-lucide="chevron-left"></i>
+            </button>
+
+            <span class="gallery-counter" id="galleryCounter" aria-live="polite">
+              1 / 2
+            </span>
+
+            <button class="gallery-button" id="galleryNext"
+                    type="button" aria-label="Sonraki görsel">
+              <i data-lucide="chevron-right"></i>
+            </button>
+          </div>
+
+          <p class="gallery-hint">
+            Diğer uygulama ekranlarını görmek için okları kullanın.
+          </p>
+
+        </div>
+      </section>
+
+      <!-- ÖNE ÇIKAN ÖZELLİKLER -->
+      <section class="project-panel">
+        <h2>Öne Çıkan Özellikler</h2>
+
+        <ul class="project-feature-list">
+          <li>
+            Paketli gıda ürünlerinin içerik etiketlerinin kamera aracılığıyla
+            taranması ve OCR ile metne dönüştürülmesi.
+          </li>
+
+          <li>
+            Google ML Kit kullanılarak görseller üzerindeki yazıların
+            otomatik olarak algılanması ve okunması.
+          </li>
+
+          <li>
+            Görüntü işleme teknikleriyle fotoğrafların kırpma, parlaklık,
+            kontrast ve gürültü iyileştirme işlemlerinden geçirilmesi.
+          </li>
+
+          <li>
+            Ürün içeriklerinde bulunan katkı maddelerinin ve kullanıcı
+            tarafından tercih edilmeyen bileşenlerin tespit edilmesi.
+          </li>
+
+          <li>
+            Yumurta kabuğu üzerindeki üretim ve üretici kodlarının
+            okunarak analiz edilmesi.
+          </li>
+
+          <li>
+            Ürünlerin son tüketim tarihlerinin görüntü üzerinden
+            algılanması ve kullanıcıya sunulması.
+          </li>
+
+          <li>
+            Analiz sonuçlarının kullanıcı dostu mobil arayüz üzerinden
+            görüntülenmesi.
+          </li>
+
+          <li>
+            Firebase altyapısı ile uygulamanın veritabanı süreçlerinin
+            desteklenmesi.
+          </li>
+        </ul>
+      </section>
+
+      <!-- KULLANILAN TEKNOLOJİLER -->
+      <section class="project-panel">
+        <h2>Kullanılan Teknolojiler</h2>
+
+        <div class="project-techs">
+          <span class="project-tech">Flutter</span>
+          <span class="project-tech">Dart</span>
+          <span class="project-tech">Firebase</span>
+          <span class="project-tech">Google ML Kit</span>
+          <span class="project-tech">OCR</span>
+          <span class="project-tech">OpenCV</span>
+          <span class="project-tech">Python</span>
+          <span class="project-tech">NLP</span>
+        </div>
+      </section>
+
+      <!-- GITHUB -->
+      <section class="project-github-panel">
+        <div>
+          <span class="project-eyebrow">KAYNAK KOD</span>
+          <h2>Projeyi GitHub'da İncele</h2>
+          <p>
+            Projenin kaynak kodlarına ve geliştirme detaylarına
+            GitHub profilim üzerinden ulaşabilirsiniz.
+          </p>
+        </div>
+
+        <a class="project-action project-action--primary"
+           href="https://github.com/beyzaaemir17"
+           target="_blank" rel="noopener noreferrer">
+          <i data-lucide="github"></i>
+          GitHub'da Görüntüle
+          <i data-lucide="external-link"></i>
+        </a>
+      </section>
+
+      <!-- SAYFA ALT NAVİGASYONU -->
+      <div class="project-detail-nav">
+        <a class="project-back" href="projects.html">
+          <i data-lucide="arrow-left"></i>
+          Projeler sayfasına dön
+        </a>
+
+        <a class="project-back" href="index.html">
+          Ana sayfa
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p>© 2026 Beyzanur Emir. Tüm hakları saklıdır.</p>
+
+      <ul class="footer__social">
+        <li>
+          <a href="https://github.com/beyzaaemir17"
+             target="_blank" rel="noopener noreferrer">GitHub</a>
+        </li>
+
+        <li>
+          <a href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/"
+             target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </li>
+
+        <li>
+          <a href="mailto:emir.beyzanur16@gmail.com">E-posta</a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/home.js"></script>
+
+  <script>
+    if (window.lucide) {
+      window.lucide.createIcons();
+    }
+  </script>
+
+</body>
+</html>

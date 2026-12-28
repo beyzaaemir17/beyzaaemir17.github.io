@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f19">
+  <meta name="description" content="Derin öğrenme ve Grad-CAM kullanılarak cilt lezyonlarının sınıflandırılması ve görsel olarak analiz edilmesi projesi.">
+  <title>Cilt Kanseri Tespiti ve Sınıflandırma | Beyzanur Emir</title>
+
+  <link rel="icon" type="image/png" href="assets/logo1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/home.css">
+
+  <script src="assets/js/home.js" defer></script>
+</head>
+
+<body class="inner-body">
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+
+      <a href="index.html" class="navbar__logo" aria-label="Beyzanur Emir ana sayfa">
+        <img src="assets/logo1.png" alt="Beyzanur Emir logosu" width="54" height="54">
+      </a>
+
+      <button class="navbar__toggle" id="menuToggle" type="button"
+              aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="menu">
+        <span class="navbar__bar"></span>
+        <span class="navbar__bar"></span>
+        <span class="navbar__bar"></span>
+      </button>
+
+      <nav class="navbar__menu" id="menu" aria-label="Ana menü">
+        <a href="about.html">Hakkımızda</a>
+        <a href="projects.html">Projeler</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="inner-page-main">
+    <article class="project-detail">
+
+      <!-- GERİ DÖN -->
+      <a class="project-back" href="projects.html">
+        ← Tüm projelere dön
+      </a>
+
+      <!-- PROJE BAŞLIĞI VE GÖRSELLER -->
+      <section class="project-hero-grid">
+
+        <!-- SOL: PROJE BİLGİLERİ -->
+        <div class="project-copy">
+
+          <span class="project-eyebrow">
+            DEEP LEARNING · COMPUTER VISION · MEDICAL AI
+          </span>
+
+          <h1 class="project-title">
+            Cilt Kanseri Tespiti ve Sınıflandırma
+          </h1>
+
+          <p class="project-summary">
+            Bu projede, dermatoskopik cilt lezyonu görüntülerinden
+            yararlanılarak cilt kanseri riski taşıyan lezyonların
+            sınıflandırılmasına yönelik derin öğrenme tabanlı bir
+            görüntü analiz sistemi geliştirilmiştir. HAM10000 veri
+            seti kullanılarak CNN ve MobileNetV2 modelleri eğitilmiş
+            ve performansları karşılaştırılmıştır. Grad-CAM yöntemi
+            sayesinde modellerin tahmin sırasında görüntünün hangi
+            bölgelerine odaklandığı görselleştirilerek model
+            kararlarının daha anlaşılır hale getirilmesi amaçlanmıştır.
+          </p>
+
+          <div class="project-actions">
+            <a class="project-action project-action--primary" href="projects.html">
+              Diğer Projeler
+            </a>
+          </div>
+
+        </div>
+
+        <!-- SAĞ: PROJE GÖRSELLERİ -->
+        <div class="project-gallery" aria-label="Cilt kanseri projesi görselleri">
+
+          <div class="gallery-viewport">
+            <div class="gallery-track">
+
+              <figure class="gallery-slide">
+                <img
+                  src="assets/images/gradcam.png"
+                  alt="Cilt lezyonu sınıflandırma modelinin Grad-CAM görselleştirmesi">
+              </figure>
+
+              <figure class="gallery-slide">
+                <img
+                  src="assets/images/cilt kanseri.png"
+                  alt="Cilt kanseri tespit ve sınıflandırma uygulaması">
+              </figure>
+
+            </div>
+          </div>
+
+          <div class="gallery-controls">
+
+            <button class="gallery-button" id="galleryPrev"
+                    type="button" aria-label="Önceki görsel">
+              ←
+            </button>
+
+            <span class="gallery-counter" id="galleryCounter" aria-live="polite">
+              1 / 2
+            </span>
+
+            <button class="gallery-button" id="galleryNext"
+                    type="button" aria-label="Sonraki görsel">
+              →
+            </button>
+
+          </div>
+
+          
+
+        </div>
+      </section>
+
+      <!-- ÖNE ÇIKAN ÖZELLİKLER -->
+      <section class="project-panel">
+
+        
+
+        <h2>Öne Çıkan Özellikler</h2>
+
+        <ul class="project-feature-list">
+
+          <li>
+            HAM10000 dermatoskopik görüntü veri seti kullanılarak
+            cilt lezyonlarının sınıflandırılması.
+          </li>
+
+          <li>
+            Evrişimsel Sinir Ağları (CNN) kullanılarak görüntü
+            sınıflandırma modelinin oluşturulması ve eğitilmesi.
+          </li>
+
+          <li>
+            MobileNetV2 mimarisi kullanılarak transfer öğrenme
+            yaklaşımıyla alternatif bir sınıflandırma modelinin
+            geliştirilmesi.
+          </li>
+
+          <li>
+            CNN ve MobileNetV2 modellerinin performanslarının
+            karşılaştırılması.
+          </li>
+
+          <li>
+            Eğitim ve değerlendirme süreçlerinde Accuracy,
+            Recall, F1-Score ve Confusion Matrix gibi metriklerin
+            kullanılması.
+          </li>
+
+          <li>
+            Sınıf dengesizliğinin model performansına etkisini
+            azaltmak amacıyla sınıf ağırlıklandırma yönteminin
+            uygulanması.
+          </li>
+
+          <li>
+            Grad-CAM yöntemiyle modelin görüntü üzerinde
+            odaklandığı bölgelerin ısı haritası şeklinde
+            görselleştirilmesi.
+          </li>
+
+          <li>
+            Eğitilen modellerin Streamlit arayüzü üzerinden
+            görüntü yüklenerek test edilebilmesi.
+          </li>
+
+        </ul>
+
+      </section>
+
+      <!-- KULLANILAN TEKNOLOJİLER -->
+      <section class="project-panel">
+
+        <span class="project-panel__label">
+          TEKNOLOJİ ALTYAPISI
+        </span>
+
+        <h2>Kullanılan Teknolojiler</h2>
+
+        <div class="project-techs">
+          <span class="project-tech">Python</span>
+          <span class="project-tech">TensorFlow</span>
+          <span class="project-tech">Keras</span>
+          <span class="project-tech">CNN</span>
+          <span class="project-tech">MobileNetV2</span>
+          <span class="project-tech">Grad-CAM</span>
+          <span class="project-tech">OpenCV</span>
+          <span class="project-tech">Streamlit</span>
+          <span class="project-tech">HAM10000</span>
+          <span class="project-tech">Derin Öğrenme</span>
+        </div>
+
+      </section>
+
+      <!-- GITHUB -->
+      <section class="project-github-panel">
+
+        <div>
+          <span class="project-eyebrow">KAYNAK KOD</span>
+
+          <h2>Projeyi GitHub'da İncele</h2>
+
+          <p>
+            Projenin kaynak kodlarına, model geliştirme süreçlerine
+            ve uygulama detaylarına GitHub deposu üzerinden
+            ulaşabilirsiniz.
+          </p>
+        </div>
+
+        <a class="project-action project-action--primary"
+           href="https://github.com/beyzaaemir17/cilt_kanseri"
+           target="_blank" rel="noopener noreferrer">
+          GitHub'da Görüntüle
+        </a>
+
+      </section>
+
+      <!-- SAYFA ALT NAVİGASYONU -->
+      <div class="project-detail-nav">
+
+        <a class="project-back" href="projects.html">
+          ← Projeler sayfasına dön
+        </a>
+
+        <a class="project-back" href="index.html">
+          Ana sayfa →
+        </a>
+
+      </div>
+
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <p>© 2026 Beyzanur Emir. Tüm hakları saklıdır.</p>
+
+      <ul class="footer__social">
+
+        <li>
+          <a href="https://github.com/beyzaaemir17"
+             target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </li>
+
+        <li>
+          <a href="mailto:emir.beyzanur16@gmail.com">
+            E-posta
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+  </footer>
+
+</body>
+</html>

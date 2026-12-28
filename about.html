@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#0b0f19" name="theme-color"/>
+<meta content="Beyzanur Emir kişisel portfolyo sitesi" name="description"/>
+<title>Hakkımızda | Beyzanur Emir</title>
+<link href="assets/logo1.png" rel="icon" type="image/png"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/home.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<style>
+    body { font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    .home-technologies { max-width:1160px; margin:0 auto; padding:12px 24px 64px; }
+    .home-technologies__heading { margin-bottom:24px; }
+    .home-technologies__heading > span { color:#60a5fa; font-size:.75rem; font-weight:800; letter-spacing:.14em; }
+    .home-technologies__heading h2 { margin:8px 0 6px; color:#fff; font-size:clamp(1.5rem,3vw,2rem); font-weight:800; }
+    .home-technologies__heading p { margin:0; color:#94a3b8; font-size:.95rem; }
+    .tech-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+    .tech-card { display:flex; align-items:center; gap:12px; min-height:62px; padding:15px 16px; border:1px solid rgba(255,255,255,.09); border-radius:15px; background:rgba(17,24,39,.72); color:#e2e8f0; font-size:.9rem; font-weight:600; transition:transform .2s,border-color .2s,background .2s; }
+    .tech-card:hover { transform:translateY(-3px); border-color:rgba(59,130,246,.5); background:rgba(30,41,59,.85); }
+    .tech-card svg { width:20px; height:20px; flex:0 0 20px; color:#60a5fa; }
+    .tech-more { text-align:center; margin-top:24px; }
+    .tech-more a { color:#60a5fa; font-size:.9rem; font-weight:600; }
+    .tech-more a:hover { color:#a5b4fc; }
+    @media(max-width:850px) { .tech-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media(max-width:580px) { .tech-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .tech-card { padding:12px; font-size:.82rem; } }
+  </style>
+</head>
+<body class="inner-body">
+<header class="navbar" id="navbar">
+<div class="navbar__inner">
+<a aria-label="Beyzanur Emir ana sayfa" class="navbar__logo" href="index.html">
+<img alt="Beyzanur Emir logosu" height="52" src="assets/logo1.png" width="52"/>
+</a>
+<button aria-controls="menu" aria-expanded="false" aria-label="Menüyü aç/kapat" class="navbar__toggle" id="menuToggle" type="button">
+<span class="navbar__bar"></span><span class="navbar__bar"></span><span class="navbar__bar"></span>
+</button>
+<nav aria-label="Ana menü" class="navbar__menu" id="menu">
+<a href="about.html">Hakkımızda</a>
+<a href="projects.html">Projeler</a>
+<a href="contact.html">İletişim</a>
+</nav>
+</div>
+</header>
+<main class="inner-page-main"><section class="scroll-mt-24 max-w-6xl mx-auto px-6 py-12" id="about">
+<div class="mb-6">
+<span class="text-xs uppercase tracking-widest text-blue-400 font-bold">Özgeçmiş &amp; Profil</span>
+<h2 class="text-3xl font-bold text-white mt-1">Hakkımda</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Sol Taraf: Paragraf -->
+<div class="lg:col-span-2 glass-card rounded-2xl p-8 sm:p-10 flex flex-col justify-center">
+<p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-6">
+           Bilgisayar Mühendisliği lisans eğitimimi başarıyla tamamladım. Lisans hayatım boyunca teorik bilgiyi sahaya taşımaya odaklanarak otonom sistemler, robotik simülasyonlar ve görüntü işleme çalışmalarının yanı sıra uçtan uca mimariye sahip birçok modern full-stack yazılım projesinde aktif roller üstlendim.
+        </p>
+<p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+          Bir bilgisayar mühendisi olarak geliştirilen sistemlerin yalnızca işlevsel değil, aynı zamanda siber tehditlere karşı dayanıklı olması gerektiğine inanıyorum. Bu doğrultuda teknolojinin ve veri akışının güvenliğini sağlamak amacıyla siber güvenlik, ağ analizi ve zafiyet tespiti alanlarında kapsamlı eğitimler alarak uygulamalı çalışmalar gerçekleştirdim.
+        </p>
+</div>
+<!-- Sağ Taraf: Kişisel Bilgi Kartı -->
+<div class="glass-card rounded-2xl p-8 flex flex-col justify-center space-y-6">
+<h3 class="text-xl font-bold text-white border-b border-slate-800 pb-3">Kişisel Bilgiler</h3>
+<!-- Konum -->
+<div class="flex items-start gap-4">
+<div class="p-2.5 rounded-xl bg-blue-500/10 text-blue-400 border border-blue-500/20">
+<i class="w-5 h-5" data-lucide="map-pin"></i>
+</div>
+<div>
+<div class="text-xs text-slate-400 font-medium">Konum</div>
+<div class="text-sm font-semibold text-white">Türkiye</div>
+</div>
+</div>
+<!-- Üniversite -->
+<div class="flex items-start gap-4">
+<div class="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+<i class="w-5 h-5" data-lucide="graduation-cap"></i>
+</div>
+<div>
+<div class="text-xs text-slate-400 font-medium">Eğitim</div>
+<div class="text-sm font-semibold text-white">Hitit Üniversitesi</div>
+<div class="text-xs text-slate-400">Bilgisayar Mühendisliği</div>
+</div>
+</div>
+<!-- E-posta -->
+<div class="flex items-start gap-4">
+<div class="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+<i class="w-5 h-5" data-lucide="mail"></i>
+</div>
+<div>
+<div class="text-xs text-slate-400 font-medium">E-posta</div>
+<a class="text-sm font-semibold text-blue-400 hover:underline break-all" href="mailto:emir.beyzanur16@gmail.com">
+              emir.beyzanur16@gmail.com
+            </a>
+</div>
+</div>
+<!-- LinkedIn -->
+<a class="flex items-start gap-4 group p-2 -m-2 rounded-xl hover:bg-slate-800/40 transition" href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/" target="_blank">
+<div class="p-2.5 rounded-xl bg-blue-500/10 text-blue-400 border border-blue-500/20 group-hover:bg-blue-500/20 transition flex items-center justify-center">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.25c-.91 0-1.64.73-1.64 1.64s.73 1.64 1.64 1.64 1.64-.73 1.64-1.64-.73-1.64-1.64-1.64Z"></path>
+</svg>
+</div>
+<div>
+<div class="text-xs text-slate-400 font-medium">LinkedIn</div>
+<div class="text-sm font-semibold text-blue-400 group-hover:underline">
+              beyzanur-emir
+            </div>
+</div>
+</a>
+</div>
+</div>
+</section>
+<section aria-label="Diğer portfolyo sayfaları" class="page-subnav">
+<a href="about.html#certificates">Sertifikalar →</a>
+</section>
+<section class="scroll-mt-24 max-w-6xl mx-auto px-6 py-16" id="certificates">
+<div class="mb-10">
+<span class="text-xs uppercase tracking-widest text-blue-400 font-bold">Eğitim &amp; Başarılar</span>
+<h2 class="text-3xl font-bold text-white mt-1">Sertifikalar ve Belgeler</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<!-- 1 -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 border border-blue-500/20">HAVACILIK</span>
+<h4 class="text-white font-bold mt-3 text-base">İHA-0 / İHA-1 Drone Pilotluğu Sertifikası</h4>
+</div>
+<p class="text-slate-400 text-xs mt-3">İnsansız hava aracı uçuş dinamikleri ve pilotaj yetkinliği.</p>
+</div>
+<!-- 2 -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">Turkcell Geleceği Yazalar</span>
+<h4 class="text-white font-bold mt-3 text-base">Python 101-201 Programlama</h4>
+</div>
+<p class="text-slate-400 text-xs mt-3">Python programlama dili temelleri ve uygulamaları.</p>
+</div>
+<!-- 3 -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-rose-500/10 text-rose-300 border border-rose-500/20">HUAWEI</span>
+<h4 class="text-white font-bold mt-3 text-base">Huawei Student Developers - Core Team</h4>
+</div>
+<p class="text-slate-400 text-xs mt-3">Geliştirici ekosistemi ve çekirdek takım liderliği.</p>
+</div>
+<!-- 4 -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">SiberVatan</span>
+<h4 class="text-white font-bold mt-3 text-base">Beyaz Şapkalı Hacker Eğitimi</h4>
+</div>
+<p class="text-slate-400 text-xs mt-3">Sızma testleri, ağ güvenliği ve zafiyet analiz uygulamaları.</p>
+</div>
+<!-- 5 -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/20">BORUSAN HOLDİNG</span>
+<h4 class="text-white font-bold mt-3 text-base">Borusan Teknoloji Okulu</h4>
+</div>
+<p class="text-slate-400 text-xs mt-3">Endüstriyel teknoloji vizyonu ve inovasyon programı,yapay zeka ile otonom sistem çözümleri.</p>
+</div>
+<!-- 6 -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">TEI</span>
+<h4 class="text-white font-bold mt-3 text-base">Havacılık Motorları Okulu</h4>
+</div>
+<p class="text-slate-400 text-xs mt-3">Havacılık motor sistemleri ve ileri mühendislik süreçleri.</p>
+</div>
+<!-- 7 -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">IBM SKILLSBUILD</span>
+<h4 class="text-white font-bold mt-3 text-base">Cybersecurity and Data</h4>
+</div>
+<p class="text-slate-400 text-xs mt-3">- Hassas veriler ve kişisel bilgilerin korunması ,Veri ihlalleri (Data Breaches),Veri ihlallerinin kurumlara etkileri</p>
+</div>
+<!-- 8 -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-300 border border-blue-500/20">IBM SKILLSBUILD</span>
+<h4 class="text-white font-bold mt-3 text-base">Üretken Yapay Zeka</h4>
+</div>
+<p class="text-slate-400 text-xs mt-3">Generative AI ve büyük dil modelleri temelleri.</p>
+</div>
+<!-- 9 -->
+<div class="glass-card rounded-xl p-6 flex flex-col justify-between">
+<div>
+<span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">AKBANK</span>
+<h4 class="text-white font-bold mt-3 text-base">Generative AI </h4>
+</div>
+<p class="text-slate-400 text-xs mt-3">Algoritma, nesne yönelimli programlama ve modern araçlar.</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+<p>© 2026 Beyzanur Emir. Tüm hakları saklıdır.</p>
+<div class="flex items-center gap-6">
+<a class="hover:text-slate-300 transition" href="https://github.com/beyzaaemir17" target="_blank">GitHub</a>
+<a class="hover:text-slate-300 transition" href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/" target="_blank">LinkedIn</a>
+<a class="hover:text-slate-300 transition" href="mailto:emir.beyzanur16@gmail.com">E-posta</a>
+</div>
+</div>
+</footer>
+<script src="assets/js/home.js"></script>
+<script>if (window.lucide) lucide.createIcons();</script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f19">
+  <meta name="description" content="AI Security Log Analyzer - Beyzanur Emir portfolyo projesi">
+  <title>AI Security Log Analyzer | Beyzanur Emir</title>
+
+  <link rel="icon" type="image/png" href="assets/logo1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+</head>
+
+<body class="inner-body">
+
+  <!-- NAVBAR: Sitenin mevcut sınıf isimleri korunmuştur. -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="Beyzanur Emir ana sayfa">
+        <img src="assets/logo1.png" alt="Beyzanur Emir logosu" width="54" height="54">
+      </a>
+
+      <button class="navbar__toggle" id="menuToggle" type="button"
+              aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="menu">
+        <span class="navbar__bar"></span>
+        <span class="navbar__bar"></span>
+        <span class="navbar__bar"></span>
+      </button>
+
+      <nav class="navbar__menu" id="menu" aria-label="Ana menü">
+        <a href="about.html">Hakkımızda</a>
+        <a href="projects.html">Projeler</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="inner-page-main">
+    <article class="project-detail">
+
+      <a class="project-back" href="projects.html">
+        <i data-lucide="arrow-left"></i>
+        Tüm projelere dön
+      </a>
+
+      <!-- PROJE AÇIKLAMASI VE GÖRSEL GALERİSİ -->
+      <section class="project-hero-grid">
+        <div class="project-copy">
+          <span class="project-eyebrow">Yapay zekâ · Siber güvenlik · Makine öğrenmesi</span>
+          <h1 class="project-title">LLM & Yapay Zekâ Destekli Güvenlik Log Analiz Platformu (Mini-SIEM / SOAR)</h1>
+          <p class="project-summary">
+            Makine öğrenmesi, yerel büyük dil modelleri (LLM) ve tehdit istihbaratını
+            bir araya getirerek web sunucusu loglarını analiz eden uçtan uca bir
+            Mini-SIEM / SOAR platformu geliştirdim. Platform; Apache ve Nginx
+            loglarını ayrıştırarak SQL Injection, XSS ve Directory Traversal gibi
+            saldırıları Regex tabanlı kurallarla, olağandışı istekleri ise
+            Isolation Forest algoritmasıyla tespit eder. Tespit edilen tehditleri
+            MITRE ATT&CK çerçevesinde eşleştirir ve Ollama üzerinde çalışan
+            Llama 3.2 modeliyle saldırının amacı, olası riskleri ve alınması
+            gereken önlemler hakkında Türkçe analizler üretir. Ayrıca saldırgan
+            IP adresleri için Nginx ve Linux iptables güvenlik duvarı kuralları
+            oluşturulmasını ve olayların PDF/CSV formatında raporlanmasını sağlar.
+          </p>
+
+          <div class="project-actions">
+            
+            <a class="project-action project-action--primary" href="projects.html">
+              <i data-lucide="layers"></i> Diğer Projeler
+            </a>
+          </div>
+        </div>
+
+        <!-- ÜÇ GÖRSELLİ KAYDIRILABİLİR GALERİ -->
+        <div class="project-gallery" aria-label="Proje ekran görüntüleri">
+          <div class="gallery-viewport">
+            <div class="gallery-track">
+              <figure class="gallery-slide">
+                <img src="assets/images/1.log.jpg"
+                     alt="Güvenlik log analiz platformu birinci ekran görüntüsü">
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/2.log.jpg"
+                     alt="Güvenlik log analiz platformu ikinci ekran görüntüsü">
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/3.log.jpg"
+                     alt="Güvenlik log analiz platformu üçüncü ekran görüntüsü">
+              </figure>
+            </div>
+          </div>
+
+          <div class="gallery-controls">
+            <button class="gallery-button" id="galleryPrev" type="button" aria-label="Önceki görsel">
+              <i data-lucide="chevron-left"></i>
+            </button>
+            <span class="gallery-counter" id="galleryCounter" aria-live="polite">1 / 3</span>
+            <button class="gallery-button" id="galleryNext" type="button" aria-label="Sonraki görsel">
+              <i data-lucide="chevron-right"></i>
+            </button>
+          </div>
+          <p class="gallery-hint">Diğer ekran görüntülerini görmek için okları kullanın.</p>
+        </div>
+      </section>
+
+      <!-- ÖNE ÇIKAN ÖZELLİKLER -->
+      <section class="project-panel">
+        <h2>Öne Çıkan Özellikler</h2>
+        <ul class="project-feature-list">
+          <li>Apache ve Nginx log formatlarının Regex tabanlı ayrıştırılması; IP, zaman, HTTP metodu, URL, durum kodu ve User-Agent bilgilerinin çıkarılması.</li>
+          <li>SQL Injection, XSS ve Directory Traversal gibi imza tabanlı saldırıların tespit edilmesi.</li>
+          <li>Isolation Forest ile olağandışı isteklerin ve şüpheli trafik davranışlarının belirlenmesi.</li>
+          <li>Ollama üzerinde yerel çalışan Llama 3.2 modeliyle tehditlerin Türkçe açıklanması ve önlem önerileri sunulması.</li>
+          <li>Tespit edilen tehditlerin MITRE ATT&CK teknikleriyle eşleştirilmesi.</li>
+          <li>Şüpheli IP adresleri için Nginx ve Linux iptables güvenlik duvarı komutlarının oluşturulması.</li>
+          <li>Streamlit ve Plotly tabanlı SOC panelinde saldırı dağılımlarının ve öne çıkan IP adreslerinin görselleştirilmesi.</li>
+          <li>Güvenlik olaylarının PDF ve CSV formatlarında raporlanması.</li>
+        </ul>
+      </section>
+
+      <!-- TEKNOLOJİLER -->
+      <section class="project-panel">
+        <h2>Kullanılan Teknolojiler</h2>
+        <div class="project-techs">
+          <span class="project-tech">Python 3.11</span>
+          <span class="project-tech">FastAPI</span>
+          <span class="project-tech">Uvicorn</span>
+          <span class="project-tech">Pydantic</span>
+          <span class="project-tech">PostgreSQL</span>
+          <span class="project-tech">SQLAlchemy</span>
+          <span class="project-tech">Scikit-Learn</span>
+          <span class="project-tech">Isolation Forest</span>
+          <span class="project-tech">Pandas</span>
+          <span class="project-tech">Ollama</span>
+          <span class="project-tech">Llama 3.2</span>
+          <span class="project-tech">Streamlit</span>
+          <span class="project-tech">Plotly Express</span>
+          <span class="project-tech">Docker</span>
+          <span class="project-tech">FPDF2</span>
+        </div>
+      </section>
+
+      <!-- GITHUB BAĞLANTISI -->
+      <section class="project-github-panel">
+        <div>
+          <span class="project-eyebrow">KAYNAK KOD</span>
+          <h2>Projeyi GitHub'da İncele</h2>
+          <p>Kaynak kodlara ve projenin geliştirme detaylarına GitHub deposundan ulaşabilirsiniz.</p>
+        </div>
+        <a class="project-action project-action--primary"
+           href="https://github.com/beyzaaemir17/ai-security-log-analyzer"
+           target="_blank" rel="noopener noreferrer">
+          <i data-lucide="github"></i> GitHub'da Görüntüle
+          <i data-lucide="external-link"></i>
+        </a>
+      </section>
+
+      <div class="project-detail-nav">
+        <a class="project-back" href="projects.html">
+          <i data-lucide="arrow-left"></i> Projeler sayfasına dön
+        </a>
+        <a class="project-back" href="index.html">
+          Ana sayfa <i data-lucide="arrow-up-right"></i>
+        </a>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- FOOTER: Sitenin mevcut footer sınıfları korunmuştur. -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p>© 2026 Beyzanur Emir. Tüm hakları saklıdır.</p>
+      <ul class="footer__social">
+        <li><a href="https://github.com/beyzaaemir17" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:emir.beyzanur16@gmail.com">E-posta</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/home.js"></script>
+  <script>
+    if (window.lucide) {
+      window.lucide.createIcons();
+    }
+  </script>
+</body>
+</html>

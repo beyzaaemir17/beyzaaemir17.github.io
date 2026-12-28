@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f19">
+  <meta name="description" content="Beyzanur Emir kişisel portfolyo sitesi">
+  <title>İletişim | Beyzanur Emir</title>
+  <link rel="icon" type="image/png" href="assets/logo1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body { font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    .home-technologies { max-width:1160px; margin:0 auto; padding:12px 24px 64px; }
+    .home-technologies__heading { margin-bottom:24px; }
+    .home-technologies__heading > span { color:#60a5fa; font-size:.75rem; font-weight:800; letter-spacing:.14em; }
+    .home-technologies__heading h2 { margin:8px 0 6px; color:#fff; font-size:clamp(1.5rem,3vw,2rem); font-weight:800; }
+    .home-technologies__heading p { margin:0; color:#94a3b8; font-size:.95rem; }
+    .tech-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+    .tech-card { display:flex; align-items:center; gap:12px; min-height:62px; padding:15px 16px; border:1px solid rgba(255,255,255,.09); border-radius:15px; background:rgba(17,24,39,.72); color:#e2e8f0; font-size:.9rem; font-weight:600; transition:transform .2s,border-color .2s,background .2s; }
+    .tech-card:hover { transform:translateY(-3px); border-color:rgba(59,130,246,.5); background:rgba(30,41,59,.85); }
+    .tech-card svg { width:20px; height:20px; flex:0 0 20px; color:#60a5fa; }
+    .tech-more { text-align:center; margin-top:24px; }
+    .tech-more a { color:#60a5fa; font-size:.9rem; font-weight:600; }
+    .tech-more a:hover { color:#a5b4fc; }
+    @media(max-width:850px) { .tech-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media(max-width:580px) { .tech-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .tech-card { padding:12px; font-size:.82rem; } }
+  </style>
+</head>
+<body class="inner-body">
+  
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo" aria-label="Beyzanur Emir ana sayfa">
+      <img src="assets/logo1.png" alt="Beyzanur Emir logosu" width="52" height="52">
+    </a>
+    <button class="navbar__toggle" id="menuToggle" type="button"
+      aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="menu">
+      <span class="navbar__bar"></span><span class="navbar__bar"></span><span class="navbar__bar"></span>
+    </button>
+    <nav class="navbar__menu" id="menu" aria-label="Ana menü">
+      <a href="about.html">Hakkımızda</a>
+      <a href="projects.html">Projeler</a>
+      <a href="contact.html">İletişim</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="inner-page-main"><section class="scroll-mt-24 max-w-6xl mx-auto px-6 py-16" id="contact">
+<div class="mb-10 text-center sm:text-left">
+<span class="text-xs uppercase tracking-widest text-blue-400 font-bold">Birlikte Çalışalım</span>
+<h2 class="text-3xl font-bold text-white mt-1">İletişime Geçin</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Sol: Bilgi & Hızlı İletişim Kartı -->
+<div class="lg:col-span-5 glass-card rounded-3xl p-8 flex flex-col justify-between">
+<div>
+<h3 class="text-2xl font-bold text-white mb-3">Bir Projeniz mi Var?</h3>
+<p class="text-slate-400 text-sm leading-relaxed mb-8">
+            Yapay zekâ modelleri, otonom sistemler veya tam kapsamlı yazılım geliştirme projeleriniz için iş birliklerine ve kariyer fırsatlarına açığım. Aşağıdaki kanallardan veya formu doldurarak hemen mesaj bırakabilirsiniz.
+          </p>
+<div class="space-y-4">
+<!-- Mail Kartı -->
+<a class="flex items-center gap-4 p-4 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-blue-500/50 transition group" href="mailto:emir.beyzanur16@gmail.com">
+<div class="p-3 rounded-xl bg-blue-500/10 text-blue-400 group-hover:bg-blue-500/20 transition">
+<i class="w-5 h-5" data-lucide="mail"></i>
+</div>
+<div class="overflow-hidden">
+<div class="text-xs text-slate-400">Doğrudan E-posta</div>
+<div class="text-sm font-semibold text-white group-hover:text-blue-400 transition truncate">emir.beyzanur16@gmail.com</div>
+</div>
+</a>
+<!-- LinkedIn Kartı -->
+<a class="flex items-center gap-4 p-4 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-blue-500/50 transition group" href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/" target="_blank">
+<div class="p-3 rounded-xl bg-blue-500/10 text-blue-400 group-hover:bg-blue-500/20 transition">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.25c-.91 0-1.64.73-1.64 1.64s.73 1.64 1.64 1.64 1.64-.73 1.64-1.64-.73-1.64-1.64-1.64Z"></path>
+</svg>
+</div>
+<div>
+<div class="text-xs text-slate-400">LinkedIn Ağı</div>
+<div class="text-sm font-semibold text-white group-hover:text-blue-400 transition">linkedin.com/in/beyzanur-emir</div>
+</div>
+</a>
+<!-- Konum Bilgisi -->
+<div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-900/60 border border-slate-800">
+<div class="p-3 rounded-xl bg-emerald-500/10 text-emerald-400">
+<i class="w-5 h-5" data-lucide="map-pin"></i>
+</div>
+<div>
+<div class="text-xs text-slate-400">Konum</div>
+<div class="text-sm font-semibold text-white">Türkiye</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-slate-800/80 text-xs text-slate-500">
+          En geç 24 saat içinde geri dönüş sağlamaktayım.
+        </div>
+</div>
+<!-- Sağ: Mesaj Gönderme Form Kartı -->
+<div class="lg:col-span-7 glass-card rounded-3xl p-8 sm:p-10">
+<form action="https://formspree.io/f/xbjnbqko" class="space-y-5" method="POST">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div>
+<label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Adınız Soyadınız</label>
+<input class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-800 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-blue-500 transition" name="name" placeholder="Örn: Ahmet Yılmaz" required="" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">E-posta Adresiniz</label>
+<input class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-800 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-blue-500 transition" name="email" placeholder="ornek@sirket.com" required="" type="email"/>
+</div>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Konu</label>
+<input class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-800 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-blue-500 transition" name="subject" placeholder="İş Birliği / Proje / Kariyer Fırsatı" required="" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Mesajınız</label>
+<textarea class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-800 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-blue-500 transition resize-none" name="message" placeholder="Projeniz veya mesajınız hakkında detay verin..." required="" rows="4"></textarea>
+</div>
+<button class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-sm transition shadow-lg shadow-blue-500/25 inline-flex items-center justify-center gap-2" type="submit">
+<span>Mesajı Gönder</span>
+<i class="w-4 h-4" data-lucide="send"></i>
+</button>
+</form>
+</div>
+</div>
+</section></main>
+  <footer class="footer">
+<div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+<p>© 2026 Beyzanur Emir. Tüm hakları saklıdır.</p>
+<div class="flex items-center gap-6">
+<a class="hover:text-slate-300 transition" href="https://github.com/beyzaaemir17" target="_blank">GitHub</a>
+<a class="hover:text-slate-300 transition" href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/" target="_blank">LinkedIn</a>
+<a class="hover:text-slate-300 transition" href="mailto:emir.beyzanur16@gmail.com">E-posta</a>
+</div>
+</div>
+</footer>
+  <script src="assets/js/home.js"></script>
+  <script>if (window.lucide) lucide.createIcons();</script>
+</body>
+</html>

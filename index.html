@@ -1,652 +1,420 @@
+
 <!DOCTYPE html>
-<html lang="tr" class="scroll-smooth">
+<html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Beyzanur Emir | Bilgisayar Mühendisi</title>
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Lucide Icons -->
-  <script src="b (2).png"></script>
-  <style>
-    body {
-      background-color: #0b0f19;
-      color: #e2e8f0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
-    .glass-card {
-      background: rgba(17, 24, 39, 0.7);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      transition: all 0.3s ease;
-    }
-    .glass-card:hover {
-      border-color: rgba(59, 130, 246, 0.4);
-      transform: translateY(-4px);
-    }
-    .skill-tag {
-      background: rgba(30, 41, 59, 0.7);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      transition: all 0.2s ease;
-    }
-    .skill-tag:hover {
-      background: rgba(59, 130, 246, 0.15);
-      border-color: rgba(59, 130, 246, 0.5);
-      transform: translateY(-2px);
-      color: #93c5fd;
-    }
-    .avatar-glow {
-      box-shadow: 0 0 50px -10px rgba(59, 130, 246, 0.4);
-    }
-  </style>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta content="#0b0f19" name="theme-color"/>
+    <meta content="Beyzanur Emir kişisel portfolyo sitesi" name="description"/>
+
+    <title>Ana Sayfa | Beyzanur Emir</title>
+
+    <link href="assets/logo1.png" rel="icon" type="image/png"/>
+
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    />
+
+    <link href="assets/css/home.css" rel="stylesheet"/>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
 </head>
-<body class="min-h-screen flex flex-col justify-between">
 
-  <!-- NAVBAR -->
-  <nav class="sticky top-0 z-50 bg-[#0b0f19]/80 backdrop-blur-md border-b border-slate-800/80">
-    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
-      <!-- Sol Üst: PC Emojisi -->
-      <a href="#" class="text-3xl hover:scale-110 transition-transform">💻</a>
-      
-      <!-- Menü Linkleri -->
-      <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
-        <a href="#about" class="hover:text-blue-400 transition">HAKKIMDA</a>
-        <a href="#experience" class="hover:text-blue-400 transition">DENEYİM</a>
-        <a href="#projects" class="hover:text-blue-400 transition">PROJELER</a>
-        <a href="#skills" class="hover:text-blue-400 transition">YETENEKLER</a>
-        <a href="#certificates" class="hover:text-blue-400 transition">SERTİFİKALAR</a>
-        <a href="#contact" class="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2.5 rounded-xl font-medium transition shadow-lg shadow-blue-500/20">İletişime Geç</a>
-      </div>
-    </div>
-  </nav>
+<body class="home-body">
 
-  <!-- HERO SECTION -->
-  <header class="max-w-6xl mx-auto px-6 pt-20 pb-12">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      
-      <!-- Sol Taraf -->
-      <div class="lg:col-span-8 order-2 lg:order-1">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-6">
-          <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span> Portfolyo
-        </div>
-        
-        <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-3">
-          BEYZANUR EMİR | <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-300 to-purple-400">BİLGİSAYAR MÜHENDİSİ</span>
-        </h1>
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="navbar__inner">
 
-        <div class="text-xs sm:text-sm font-semibold tracking-wider text-blue-400 mb-6 uppercase">
-          LLM DEVELOPER &nbsp;|&nbsp; PYTHON DEVELOPER &nbsp;|&nbsp; COMPUTER VISION &nbsp;|&nbsp; CYBER SECURITY
-        </div>
-
-        <p class="max-w-2xl text-base sm:text-lg text-slate-300 leading-relaxed mb-8">
-          Bilgisayar mühendisliği alanında aldığım eğitimle; yapay zekâ, otonom sistemler ve yazılım geliştirme konularında güçlü bir teknik birikime sahibim. Analitik düşünme ve problem çözme yeteneğimle, yenilikçi projelerde ve ArGe çalışmalarında aktif rol aldım. Takım çalışmasına yatkın, sürekli öğrenmeye açık bir mühendis olarak, teknik becerilerimi uygulayıp geliştirebileceğim yeni kariyer fırsatları arıyorum.
-        </p>
-
-        <!-- Eylem Butonları -->
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="https://github.com/beyzaaemir17" target="_blank" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-medium transition border border-slate-700">
-            <i data-lucide="github" class="w-5 h-5"></i> GitHub Profili
-          </a>
-          <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium transition shadow-lg shadow-blue-500/20">
-            Projeleri İncele <i data-lucide="arrow-down" class="w-4 h-4"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Sağ Taraf: Profil Fotoğrafı -->
-      <div class="lg:col-span-4 order-1 lg:order-2 flex justify-center">
-        <div class="relative group">
-          <div class="w-56 h-56 sm:w-64 sm:h-64 rounded-3xl p-1.5 bg-gradient-to-tr from-blue-500 via-indigo-500 to-purple-500 avatar-glow transition-transform duration-300 group-hover:scale-105">
-            <img 
-              src="b(2).png" 
-              alt="Beyzanur Emir" 
-              class="w-full h-full object-cover rounded-[22px] bg-slate-900"
-              onerror="this.onerror=null; this.src='https://github.com/beyzaaemir17.png';" 
-            />
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- METRİK ŞERİDİ -->
-    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-12 pt-8 border-t border-slate-800/80">
-      <div class="glass-card rounded-2xl p-5 text-center">
-        <div class="text-3xl font-extrabold text-blue-400 mb-1">6+</div>
-        <div class="text-xs text-slate-400 font-medium uppercase tracking-wider">Mühendislik Projesi</div>
-      </div>
-      <div class="glass-card rounded-2xl p-5 text-center">
-        <div class="text-3xl font-extrabold text-indigo-400 mb-1">TEKNOFEST</div>
-        <div class="text-xs text-slate-400 font-medium uppercase tracking-wider">İKA Robotik Takımı</div>
-      </div>
-      <div class="glass-card rounded-2xl p-5 text-center">
-        <div class="text-3xl font-extrabold text-purple-400 mb-1">10+</div>
-        <div class="text-xs text-slate-400 font-medium uppercase tracking-wider">Teknik Sertifika</div>
-      </div>
-      <div class="glass-card rounded-2xl p-5 text-center">
-        <div class="text-3xl font-extrabold text-emerald-400 mb-1">Lisans</div>
-        <div class="text-xs text-slate-400 font-medium uppercase tracking-wider">Hitit Bilgisayar Müh.</div>
-      </div>
-    </div>
-  </header>
-
-  <!-- HAKKIMDA BÖLÜMÜ -->
-  <section id="about" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-12">
-    <div class="mb-6">
-      <span class="text-xs uppercase tracking-widest text-blue-400 font-bold">Özgeçmiş & Profil</span>
-      <h2 class="text-3xl font-bold text-white mt-1">Hakkımda</h2>
-    </div>
-
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-      
-      <!-- Sol Taraf: Paragraf -->
-      <div class="lg:col-span-2 glass-card rounded-2xl p-8 sm:p-10 flex flex-col justify-center">
-        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-6">
-           Hitit Üniversitesi Bilgisayar Mühendisliği lisans eğitimimi başarıyla tamamladım. Lisans hayatım boyunca teorik bilgiyi sahaya taşımaya odaklanarak otonom sistemler, robotik simülasyonlar ve görüntü işleme çalışmalarının yanı sıra uçtan uca mimariye sahip birçok modern full-stack yazılım projesinde aktif roller üstlendim.
-        </p>
-        <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
-          Bir bilgisayar mühendisi olarak geliştirilen sistemlerin yalnızca işlevsel değil, aynı zamanda siber tehditlere karşı dayanıklı olması gerektiğine inanıyorum. Bu doğrultuda teknolojinin ve veri akışının güvenliğini sağlamak amacıyla siber güvenlik, ağ analizi ve zafiyet tespiti alanlarında kapsamlı eğitimler alarak uygulamalı çalışmalar gerçekleştirdim.
-        </p>
-      </div>
-
-      <!-- Sağ Taraf: Kişisel Bilgi Kartı -->
-      <div class="glass-card rounded-2xl p-8 flex flex-col justify-center space-y-6">
-        <h3 class="text-xl font-bold text-white border-b border-slate-800 pb-3">Kişisel Bilgiler</h3>
-        
-        <!-- Konum -->
-        <div class="flex items-start gap-4">
-          <div class="p-2.5 rounded-xl bg-blue-500/10 text-blue-400 border border-blue-500/20">
-            <i data-lucide="map-pin" class="w-5 h-5"></i>
-          </div>
-          <div>
-            <div class="text-xs text-slate-400 font-medium">Konum</div>
-            <div class="text-sm font-semibold text-white">Bursa, Türkiye</div>
-          </div>
-        </div>
-
-        <!-- Üniversite -->
-        <div class="flex items-start gap-4">
-          <div class="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
-            <i data-lucide="graduation-cap" class="w-5 h-5"></i>
-          </div>
-          <div>
-            <div class="text-xs text-slate-400 font-medium">Eğitim</div>
-            <div class="text-sm font-semibold text-white">Hitit Üniversitesi</div>
-            <div class="text-xs text-slate-400">Bilgisayar Mühendisliği</div>
-          </div>
-        </div>
-
-        <!-- E-posta -->
-        <div class="flex items-start gap-4">
-          <div class="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-            <i data-lucide="mail" class="w-5 h-5"></i>
-          </div>
-          <div>
-            <div class="text-xs text-slate-400 font-medium">E-posta</div>
-            <a href="mailto:emir.beyzanur16@gmail.com" class="text-sm font-semibold text-blue-400 hover:underline break-all">
-              emir.beyzanur16@gmail.com
-            </a>
-          </div>
-        </div>
-
-        <!-- LinkedIn -->
-        <a href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/" target="_blank" class="flex items-start gap-4 group p-2 -m-2 rounded-xl hover:bg-slate-800/40 transition">
-          <div class="p-2.5 rounded-xl bg-blue-500/10 text-blue-400 border border-blue-500/20 group-hover:bg-blue-500/20 transition flex items-center justify-center">
-            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.25c-.91 0-1.64.73-1.64 1.64s.73 1.64 1.64 1.64 1.64-.73 1.64-1.64-.73-1.64-1.64-1.64Z"/>
-            </svg>
-          </div>
-          <div>
-            <div class="text-xs text-slate-400 font-medium">LinkedIn</div>
-            <div class="text-sm font-semibold text-blue-400 group-hover:underline">
-              beyzanur-emir
-            </div>
-          </div>
-        </a>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- DENEYİM & EĞİTİM ZAMAN ÇİZELGESİ -->
-  <section id="experience" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-12">
-    <div class="mb-10">
-      <span class="text-xs uppercase tracking-widest text-blue-400 font-bold">Kariyer & Yol Haritası</span>
-      <h2 class="text-3xl font-bold text-white mt-1">Deneyim ve Eğitim</h2>
-    </div>
-
-    <div class="glass-card rounded-3xl p-8 sm:p-10">
-      <div class="relative border-l-2 border-slate-800 ml-3 sm:ml-4 space-y-12">
-        
-        <!-- Deneyim 1: T3 Vakfı Deneyap Atölyesi -->
-        <div class="relative pl-8 sm:pl-10">
-          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-blue-500 border-4 border-[#0b0f19]"></div>
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 border border-blue-500/20">Haz 2026 – Tem 2026</span>
-            <span class="text-xs font-medium text-slate-400">T3 Vakfı — Deneyap Atölyesi</span>
-          </div>
-          <h4 class="text-xl font-bold text-white mb-2">Eğitmen</h4>
-          <ul class="text-slate-300 text-sm leading-relaxed space-y-2 list-disc list-inside">
-            <li>30 gün süren atölyede siber güvenlik ve mobil uygulama geliştirme eğitimi verdim.</li>
-            <li>Lise grubuna yönelik temel siber güvenlik kavramları, saldırı tipleri ve güvenli internet kullanımı üzerine uygulamalı içerikler hazırladım.</li>
-            <li>Ortaokul grubuna MIT App Inventor ile algoritma mantığını öğreterek toplam 12 mobil uygulama geliştirmelerini sağladım.</li>
-          </ul>
-        </div>
-
-        <!-- Deneyim 2: İletişim Yazılım -->
-        <div class="relative pl-8 sm:pl-10">
-          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-indigo-500 border-4 border-[#0b0f19]"></div>
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">Ağu 2025 – Eyl 2025</span>
-            <span class="text-xs font-medium text-slate-400">İletişim Yazılım</span>
-          </div>
-          <h4 class="text-xl font-bold text-white mb-2">Frontend-Backend Stajyer</h4>
-          <ul class="text-slate-300 text-sm leading-relaxed space-y-2 list-disc list-inside">
-            <li>.NET MVC ve SQL Server kullanarak kullanıcı girişi, yorumlama ve admin paneli içeren tam fonksiyonel bir blog uygulaması geliştirdim.</li>
-            <li>Kullanıcı kayıt/giriş, yorumlama ve öneri sistemi gibi uçtan uca kullanıcı etkileşimi sağlayan modüller tasarladım.</li>
-            <li>Yazı yönetimi ve rol bazlı yetkilendirme içeren admin paneliyle içerik yönetimini merkezi hale getirdim.</li>
-          </ul>
-        </div>
-
-        <!-- Deneyim 3: Karsan Otomotiv -->
-        <div class="relative pl-8 sm:pl-10">
-          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-purple-500 border-4 border-[#0b0f19]"></div>
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">Tem 2025 – Ağu 2025</span>
-            <span class="text-xs font-medium text-slate-400">Karsan Otomotiv — Bilgi İşlem Birimi</span>
-          </div>
-          <h4 class="text-xl font-bold text-white mb-2">Bilgi İşlem Birimi - Stajyer</h4>
-          <ul class="text-slate-300 text-sm leading-relaxed space-y-2 list-disc list-inside">
-            <li>Multipass tabanlı sanal makine yönetimi projesinde kurulum ve otomasyon adımlarında backend geliştirici stajyeri olarak görev aldım.</li>
-            <li>Sunucu ve sanal makine oluşturma/silme gibi işlemler için otomatikleştirilmiş backend akışları ve API endpoint’lerinin geliştirilmesine destek oldum.</li>
-            <li>REST API endpoint’lerini Swagger arayüzü üzerinden dokümante edip test ederek okunabilir ve sürdürülebilir bir REST API yapısı oluşturdum.</li>
-            <li>Mistral tabanlı büyük dil modellerini OpenWebUI üzerinden prompt yazarak kullanıp komut üretimi ve teknik dokümantasyon hazırlığını hızlandırdım.</li>
-          </ul>
-        </div>
-
-        <!-- Eğitim: Hitit Üniversitesi -->
-        <div class="relative pl-8 sm:pl-10">
-          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-500 border-4 border-[#0b0f19]"></div>
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">2022 – 2026</span>
-            <span class="text-xs font-medium text-slate-400">Hitit Üniversitesi</span>
-          </div>
-          <h4 class="text-xl font-bold text-white mb-2">Bilgisayar Mühendisliği (Lisans)</h4>
-          <p class="text-slate-300 text-sm leading-relaxed">
-            Yapay zekâ, bilgisayarla görme, otonom sistemler (ROS 2 & Gazebo) ve tam kapsamlı modern web/mobil yazılım geliştirme odaklı mühendislik lisans eğitimi.
-          </p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJELER BÖLÜMÜ -->
-  <section id="projects" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-16">
-    <div class="mb-12">
-      <span class="text-xs uppercase tracking-widest text-blue-400 font-bold">Seçili Projeler</span>
-      <h2 class="text-3xl font-bold text-white mt-1">Mühendislik Çalışmaları</h2>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-      
-      <!-- Proje 1 -->
-      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
-        <div>
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-300 border border-blue-500/20">MULTIPASS</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">VIRTUALIZATION</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">FULL STACK</span>
-          </div>
-          <h3 class="text-2xl font-bold text-white mb-3">Multipass Sanal Makine Yönetimi</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-6">
-            Multipass altyapısını kullanarak Ubuntu sanal makinelerini (VM) merkezi olarak yöneten, başlatma, durdurma, izleme ve kaynak yapılandırma işlemlerini kolaylaştıran yönetim platformu.
-          </p>
-        </div>
-        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-          <a href="https://github.com/beyzaaemir17/multipass_frontend" target="_blank" class="text-blue-400 hover:text-blue-300 text-sm font-medium inline-flex items-center gap-1.5 transition">
-            Repoyu Görüntüle <i data-lucide="external-link" class="w-4 h-4"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Proje 2 -->
-      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
-        <div>
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">FASTAPI</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-300 border border-blue-500/20">MACHINE LEARNING</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">LLAMA 3.2</span>
-          </div>
-          <h3 class="text-2xl font-bold text-white mb-3">AI Security Log Analyzer</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-6">
-            Ağ ve sistem loglarını anomali tespiti için makine öğrenimi modelleriyle (Isolation Forest) filtreleyen ve LLM tabanlı analiz ile raporlayan açık kaynaklı güvenlik platformu.
-          </p>
-        </div>
-        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-          <a href="https://github.com/beyzaaemir17/ai-security-log-analyzer" target="_blank" class="text-blue-400 hover:text-blue-300 text-sm font-medium inline-flex items-center gap-1.5 transition">
-            Repoyu Görüntüle <i data-lucide="external-link" class="w-4 h-4"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Proje 3 -->
-      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
-        <div>
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-sky-500/10 text-sky-300 border border-sky-500/20">FLUTTER</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/20">ML KIT OCR</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-300 border border-orange-500/20">FIREBASE</span>
-          </div>
-          <h3 class="text-2xl font-bold text-white mb-3">Mobil OCR ile Paketli Gıda Analizi</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-6">
-            Mobil kamera ile paketli gıda etiketlerini tarayarak içerik ve katkı maddelerini optik karakter tanıma (OCR) ile ayrıştıran, alerjen ve sağlık risk analizini kullanıcıya sunan mobil uygulama.
-          </p>
-        </div>
-        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-          <a href="https://github.com/beyzaaemir17" target="_blank" class="text-blue-400 hover:text-blue-300 text-sm font-medium inline-flex items-center gap-1.5 transition">
-            Repoyu Görüntüle <i data-lucide="external-link" class="w-4 h-4"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Proje 4 -->
-      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
-        <div>
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-300 border border-blue-500/20">WEB DEV</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">FULL STACK</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-yellow-500/10 text-yellow-300 border border-yellow-500/20">DATABASE</span>
-          </div>
-          <h3 class="text-2xl font-bold text-white mb-3">Akıllı Staj Yönetim Sistemi</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-6">
-            Öğrencilerin staj başvuru süreçlerini, evrak teslimlerini ve değerlendirme aşamalarını dijitalleştiren kapsamlı yönetim ve takip otomasyonu.
-          </p>
-        </div>
-        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-          <a href="https://github.com/beyzaaemir17/akilli_staj_yonetim_sistemi" target="_blank" class="text-blue-400 hover:text-blue-300 text-sm font-medium inline-flex items-center gap-1.5 transition">
-            Repoyu Görüntüle <i data-lucide="external-link" class="w-4 h-4"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Proje 5 -->
-      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between md:col-span-2">
-        <div>
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-rose-500/10 text-rose-300 border border-rose-500/20">DEEP LEARNING</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-300 border border-blue-500/20">CNN</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">MEDICAL AI</span>
-          </div>
-          <h3 class="text-2xl font-bold text-white mb-3">Cilt Kanseri Tespiti & Sınıflandırma</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-6">
-            Dermatoskopik görüntüler üzerinden derin öğrenme ve evrişimli sinir ağları (CNN) kullanarak lezyonların iyi veya kötü huylu olup olmadığını sınıflandıran medikal yapay zekâ modeli.
-          </p>
-        </div>
-        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-          <a href="https://github.com/beyzaaemir17/cilt_kanseri" target="_blank" class="text-blue-400 hover:text-blue-300 text-sm font-medium inline-flex items-center gap-1.5 transition">
-            Repoyu Görüntüle <i data-lucide="external-link" class="w-4 h-4"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Proje 6 -->
-      <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
-        <div>
-          <div class="flex flex-wrap gap-2 mb-4">
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">ROS 2</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">GAZEBO</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-yellow-500/10 text-yellow-300 border border-yellow-500/20">YOLO</span>
-            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-300 border border-blue-500/20">AUTONOMOUS</span>
-          </div>
-          <h3 class="text-2xl font-bold text-white mb-3">TEKNOFEST İnsansız Kara Aracı (İKA)</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-6">
-            2025–2026 TEKNOFEST yarışması kapsamında aracın ve çevresinin Gazebo ile simülasyon ortamının tasarlanması, ROS 2 haberleşme mimarisi ile bileşenlerin entegrasyonu ve YOLO algoritması ile gerçek zamanlı nesne tespiti/takibi görevleri geliştirildi.
-          </p>
-        </div>
-        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
-          <a href="https://github.com/beyzaaemir17" target="_blank" class="text-blue-400 hover:text-blue-300 text-sm font-medium inline-flex items-center gap-1.5 transition">
-            Repoyu Görüntüle <i data-lucide="external-link" class="w-4 h-4"></i>
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- YETENEKLER BÖLÜMÜ -->
-  <section id="skills" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-16">
-    <div class="mb-10">
-      <span class="text-xs uppercase tracking-widest text-blue-400 font-bold">Teknik Yetkinlikler</span>
-      <h2 class="text-3xl font-bold text-white mt-1">Araçlar ve Teknolojiler</h2>
-    </div>
-
-    <div class="glass-card rounded-2xl p-8">
-      <div class="flex flex-wrap gap-3">
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">Flutter</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">React.js</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">SQL Server</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">MySQL</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">YOLOv8</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">Nesne Tespiti</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">Kali Linux</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">Derin Öğrenme</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">C# (Başlangıç)</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">Python</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">HTML/CSS</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">.NET MVC Mimarisi</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">OOP</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">LLM</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">Doğal Dil İşleme</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">ROS2</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">Gazebo</span>
-        <span class="skill-tag px-4 py-2 rounded-xl text-sm font-medium text-slate-200">Flutter-Dart Programlama</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- SERTİFİKALAR BÖLÜMÜ -->
-  <section id="certificates" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-16">
-    <div class="mb-10">
-      <span class="text-xs uppercase tracking-widest text-blue-400 font-bold">Eğitim & Başarılar</span>
-      <h2 class="text-3xl font-bold text-white mt-1">Sertifikalar ve Belgeler</h2>
-    </div>
-    
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-      
-      <!-- 1 -->
-      <div class="glass-card rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 border border-blue-500/20">HAVACILIK</span>
-          <h4 class="text-white font-bold mt-3 text-base">İHA-0 / İHA-1 Drone Pilotluğu Sertifikası</h4>
-        </div>
-        <p class="text-slate-400 text-xs mt-3">İnsansız hava aracı uçuş dinamikleri ve pilotaj yetkinliği.</p>
-      </div>
-
-      <!-- 2 -->
-      <div class="glass-card rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">BOĞAZİÇİ ENSTİTÜSÜ</span>
-          <h4 class="text-white font-bold mt-3 text-base">AR-GE Projeleri Eğitimi</h4>
-        </div>
-        <p class="text-slate-400 text-xs mt-3">Proje geliştirme, fonlama ve Ar-Ge süreçleri metodolojisi.</p>
-      </div>
-
-      <!-- 3 -->
-      <div class="glass-card rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-rose-500/10 text-rose-300 border border-rose-500/20">HUAWEI</span>
-          <h4 class="text-white font-bold mt-3 text-base">Huawei Student Developers - Core Team</h4>
-        </div>
-        <p class="text-slate-400 text-xs mt-3">Geliştirici ekosistemi ve çekirdek takım liderliği.</p>
-      </div>
-
-      <!-- 4 -->
-      <div class="glass-card rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">ANBEAN KAMPÜS</span>
-          <h4 class="text-white font-bold mt-3 text-base">Engineering Week</h4>
-        </div>
-        <p class="text-slate-400 text-xs mt-3">Mühendislik uygulamaları ve sektör odaklı teknik oturumlar.</p>
-      </div>
-
-      <!-- 5 -->
-      <div class="glass-card rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/20">BORUSAN HOLDİNG</span>
-          <h4 class="text-white font-bold mt-3 text-base">Borusan Teknoloji Okulu</h4>
-        </div>
-        <p class="text-slate-400 text-xs mt-3">Endüstriyel teknoloji vizyonu ve inovasyon programı.</p>
-      </div>
-
-      <!-- 6 -->
-      <div class="glass-card rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">TEI</span>
-          <h4 class="text-white font-bold mt-3 text-base">Havacılık Motorları Okulu</h4>
-        </div>
-        <p class="text-slate-400 text-xs mt-3">Havacılık motor sistemleri ve ileri mühendislik süreçleri.</p>
-      </div>
-
-      <!-- 7 -->
-      <div class="glass-card rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">SİBERVATAN</span>
-          <h4 class="text-white font-bold mt-3 text-base">Beyaz Şapkalı Hacker Eğitimi</h4>
-        </div>
-        <p class="text-slate-400 text-xs mt-3">Sızma testleri, ağ güvenliği ve zafiyet analiz uygulamaları.</p>
-      </div>
-
-      <!-- 8 -->
-      <div class="glass-card rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-300 border border-blue-500/20">IBM SKILLSBUILD</span>
-          <h4 class="text-white font-bold mt-3 text-base">Üretken Yapay Zeka</h4>
-        </div>
-        <p class="text-slate-400 text-xs mt-3">Generative AI ve büyük dil modelleri temelleri.</p>
-      </div>
-
-      <!-- 9 -->
-      <div class="glass-card rounded-xl p-6 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">BTK AKADEMİ</span>
-          <h4 class="text-white font-bold mt-3 text-base">Yazılım Geliştirme Kampı</h4>
-        </div>
-        <p class="text-slate-400 text-xs mt-3">Algoritma, nesne yönelimli programlama ve modern araçlar.</p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- İLETİŞİM KARTI BÖLÜMÜ -->
-  <section id="contact" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-16">
-    <div class="mb-10 text-center sm:text-left">
-      <span class="text-xs uppercase tracking-widest text-blue-400 font-bold">Birlikte Çalışalım</span>
-      <h2 class="text-3xl font-bold text-white mt-1">İletişime Geçin</h2>
-    </div>
-
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
-      
-      <!-- Sol: Bilgi & Hızlı İletişim Kartı -->
-      <div class="lg:col-span-5 glass-card rounded-3xl p-8 flex flex-col justify-between">
-        <div>
-          <h3 class="text-2xl font-bold text-white mb-3">Bir Projeniz mi Var?</h3>
-          <p class="text-slate-400 text-sm leading-relaxed mb-8">
-            Yapay zekâ modelleri, otonom sistemler veya tam kapsamlı yazılım geliştirme projeleriniz için iş birliklerine ve kariyer fırsatlarına açığım. Aşağıdaki kanallardan veya formu doldurarak hemen mesaj bırakabilirsiniz.
-          </p>
-
-          <div class="space-y-4">
-            <!-- Mail Kartı -->
-            <a href="mailto:emir.beyzanur16@gmail.com" class="flex items-center gap-4 p-4 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-blue-500/50 transition group">
-              <div class="p-3 rounded-xl bg-blue-500/10 text-blue-400 group-hover:bg-blue-500/20 transition">
-                <i data-lucide="mail" class="w-5 h-5"></i>
-              </div>
-              <div class="overflow-hidden">
-                <div class="text-xs text-slate-400">Doğrudan E-posta</div>
-                <div class="text-sm font-semibold text-white group-hover:text-blue-400 transition truncate">emir.beyzanur16@gmail.com</div>
-              </div>
+            <a
+                aria-label="Beyzanur Emir ana sayfa"
+                class="navbar__logo"
+                href="index.html"
+            >
+                <img
+                    alt="Beyzanur Emir logosu"
+                    height="52"
+                    src="assets/logo1.png"
+                    width="52"
+                />
             </a>
 
-            <!-- LinkedIn Kartı -->
-            <a href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-blue-500/50 transition group">
-              <div class="p-3 rounded-xl bg-blue-500/10 text-blue-400 group-hover:bg-blue-500/20 transition">
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.25c-.91 0-1.64.73-1.64 1.64s.73 1.64 1.64 1.64 1.64-.73 1.64-1.64-.73-1.64-1.64-1.64Z"/>
-                </svg>
-              </div>
-              <div>
-                <div class="text-xs text-slate-400">LinkedIn Ağı</div>
-                <div class="text-sm font-semibold text-white group-hover:text-blue-400 transition">linkedin.com/in/beyzanur-emir</div>
-              </div>
-            </a>
+            <button
+                aria-controls="menu"
+                aria-expanded="false"
+                aria-label="Menüyü aç/kapat"
+                class="navbar__toggle"
+                id="menuToggle"
+                type="button"
+            >
+                <span class="navbar__bar"></span>
+                <span class="navbar__bar"></span>
+                <span class="navbar__bar"></span>
+            </button>
 
-            <!-- Konum Bilgisi -->
-            <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-900/60 border border-slate-800">
-              <div class="p-3 rounded-xl bg-emerald-500/10 text-emerald-400">
-                <i data-lucide="map-pin" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <div class="text-xs text-slate-400">Konum</div>
-                <div class="text-sm font-semibold text-white">Bursa, Türkiye</div>
-              </div>
+            <nav
+                aria-label="Ana menü"
+                class="navbar__menu"
+                id="menu"
+            >
+                <a href="about.html">Hakkımızda</a>
+                <a href="projects.html">Projeler</a>
+                <a href="contact.html">İletişim</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main class="home-main">
+
+        <!-- HERO ALANI -->
+        <section
+            aria-labelledby="hero-title"
+            class="hero"
+        >
+
+            <div class="hero__inner">
+
+                <div class="hero__text">
+
+                    <h1 class="hero__title" id="hero-title">
+
+                        <span class="hero__line">KARMAŞIK</span>
+
+                        <span class="hero__line">PROBLEMLERİ</span>
+
+                        <span class="hero__line hero__line--accent">
+                            YALIN YAZILIMLARLA
+                        </span>
+
+                        <span class="hero__line">ÇÖZÜYORUZ.</span>
+
+                    </h1>
+
+                    <p class="hero__desc">
+                        Web ve mobil platformlar, bilgisayarlı görü
+                        sistemleri ve akıllı otomasyon projeleriyle
+                        teknolojinin sınırlarını pratiğe döküyoruz.
+                    </p>
+
+                    <a class="btn" href="projects.html">
+                        Projeleri İncele →
+                    </a>
+
+                </div>
+
+
+                <div class="hero__visual">
+
+                    <div class="logo-stage">
+
+                        <div
+                            aria-hidden="true"
+                            class="logo-stage__glow"
+                        ></div>
+
+                        <div class="logo-stage__float">
+
+                            <img
+                                alt="Beyzanur Emir kişisel logosu"
+                                height="2000"
+                                src="assets/logo1.png"
+                                width="2000"
+                            />
+
+                        </div>
+
+                    </div>
+
+                </div>
+
             </div>
-          </div>
+
+        </section>
+
+
+        <!-- TEKNİK YETKİNLİKLER -->
+        <section
+            class="home-skills-section"
+            id="skills"
+            aria-labelledby="skills-title"
+        >
+
+            <div class="skills-heading">
+
+                <span>TECHNICAL EXPERTISE</span>
+
+                <h2 id="skills-title">
+                    Teknik Yetkinlikler
+                </h2>
+
+                <p>
+                    Yazılım geliştirme süreçlerinde kullandığım
+                    teknolojiler, araçlar ve çalışma alanları.
+                </p>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+                <!-- PROGRAMLAMA DİLLERİ -->
+                <article class="skill-category">
+
+                    <div class="skill-category__top">
+
+                        <div class="skill-category__icon">
+                            <i data-lucide="code-2"></i>
+                        </div>
+
+                        <div>
+                            <h3 class="skill-category__title">
+                                Programlama Dilleri
+                            </h3>
+
+                            <p class="skill-category__subtitle">
+                                Programming Languages
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">Dart</span>
+                    </div>
+
+                </article>
+
+
+                <!-- WEB GELİŞTİRME -->
+                <article class="skill-category">
+
+                    <div class="skill-category__top">
+
+                        <div class="skill-category__icon">
+                            <i data-lucide="globe"></i>
+                        </div>
+
+                        <div>
+                            <h3 class="skill-category__title">
+                                Web Geliştirme
+                            </h3>
+
+                            <p class="skill-category__subtitle">
+                                Web Development
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">.NET MVC</span>
+                    </div>
+
+                </article>
+
+
+                <!-- YAPAY ZEKA VE GÖRÜNTÜ İŞLEME -->
+                <article class="skill-category">
+
+                    <div class="skill-category__top">
+
+                        <div class="skill-category__icon">
+                            <i data-lucide="brain-circuit"></i>
+                        </div>
+
+                        <div>
+                            <h3 class="skill-category__title">
+                                Yapay Zekâ ve Görüntü İşleme
+                            </h3>
+
+                            <p class="skill-category__subtitle">
+                                AI & Computer Vision
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-tags">
+                        <span class="skill-tag">YOLOv8</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Keras</span>
+                        <span class="skill-tag">Derin Öğrenme</span>
+                        <span class="skill-tag">OCR</span>
+                        <span class="skill-tag">LLM</span>
+                        <span class="skill-tag">Doğal Dil İşleme</span>
+                    </div>
+
+                </article>
+
+
+                <!-- SİBER GÜVENLİK -->
+                <article class="skill-category">
+
+                    <div class="skill-category__top">
+
+                        <div class="skill-category__icon">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+
+                        <div>
+                            <h3 class="skill-category__title">
+                                Siber Güvenlik
+                            </h3>
+
+                            <p class="skill-category__subtitle">
+                                Cybersecurity
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-tags">
+                        <span class="skill-tag">Kali Linux</span>
+                        <span class="skill-tag">SIEM</span>
+                        <span class="skill-tag">Log Analizi</span>
+                        <span class="skill-tag">Regex</span>
+                    </div>
+
+                </article>
+
+
+                <!-- ROBOTİK VE SİMÜLASYON -->
+                <article class="skill-category">
+
+                    <div class="skill-category__top">
+
+                        <div class="skill-category__icon">
+                            <i data-lucide="bot"></i>
+                        </div>
+
+                        <div>
+                            <h3 class="skill-category__title">
+                                Robotik ve Simülasyon
+                            </h3>
+
+                            <p class="skill-category__subtitle">
+                                Robotics & Simulation
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-tags">
+                        <span class="skill-tag">ROS 2</span>
+                        <span class="skill-tag">Gazebo</span>
+                        <span class="skill-tag">URDF</span>
+                        <span class="skill-tag">Ubuntu</span>
+                    </div>
+
+                </article>
+
+
+                <!-- VERİTABANI VE ARAÇLAR -->
+                <article class="skill-category">
+
+                    <div class="skill-category__top">
+
+                        <div class="skill-category__icon">
+                            <i data-lucide="database"></i>
+                        </div>
+
+                        <div>
+                            <h3 class="skill-category__title">
+                                Veritabanı ve Araçlar
+                            </h3>
+
+                            <p class="skill-category__subtitle">
+                                Database & Tools
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">SQL Server</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+
+            <p>
+                © 2026 Beyzanur Emir. Tüm hakları saklıdır.
+            </p>
+
+            <div class="flex items-center gap-6">
+
+                <a
+                    class="hover:text-slate-300 transition"
+                    href="https://github.com/beyzaaemir17"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub
+                </a>
+
+                <a
+                    class="hover:text-slate-300 transition"
+                    href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    LinkedIn
+                </a>
+
+                <a
+                    class="hover:text-slate-300 transition"
+                    href="mailto:emir.beyzanur16@gmail.com"
+                >
+                    E-posta
+                </a>
+
+            </div>
+
         </div>
 
-        <div class="mt-8 pt-6 border-t border-slate-800/80 text-xs text-slate-500">
-          En geç 24 saat içinde geri dönüş sağlamaktayım.
-        </div>
-      </div>
+    </footer>
 
-      <!-- Sağ: Mesaj Gönderme Form Kartı -->
-      <div class="lg:col-span-7 glass-card rounded-3xl p-8 sm:p-10">
-        <form action="https://formspree.io/f/xbjnbqko" method="POST" class="space-y-5">
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            <div>
-              <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Adınız Soyadınız</label>
-              <input type="text" name="name" required placeholder="Örn: Ahmet Yılmaz" class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-800 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-blue-500 transition">
-            </div>
-            <div>
-              <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">E-posta Adresiniz</label>
-              <input type="email" name="email" required placeholder="ornek@sirket.com" class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-800 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-blue-500 transition">
-            </div>
-          </div>
 
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Konu</label>
-            <input type="text" name="subject" required placeholder="İş Birliği / Proje / Kariyer Fırsatı" class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-800 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-blue-500 transition">
-          </div>
+    <!-- SCRIPTS -->
+    <script src="assets/js/home.js"></script>
 
-          <div>
-            <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">Mesajınız</label>
-            <textarea name="message" rows="4" required placeholder="Projeniz veya mesajınız hakkında detay verin..." class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-800 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-blue-500 transition resize-none"></textarea>
-          </div>
+    <script>
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+    </script>
 
-          <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-sm transition shadow-lg shadow-blue-500/25 inline-flex items-center justify-center gap-2">
-            <span>Mesajı Gönder</span>
-            <i data-lucide="send" class="w-4 h-4"></i>
-          </button>
-        </form>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="border-t border-slate-800/80 py-10 mt-6">
-    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-      <p>© 2026 Beyzanur Emir. Tüm hakları saklıdır.</p>
-      <div class="flex items-center gap-6">
-        <a href="https://github.com/beyzaaemir17" target="_blank" class="hover:text-slate-300 transition">GitHub</a>
-        <a href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/" target="_blank" class="hover:text-slate-300 transition">LinkedIn</a>
-        <a href="mailto:emir.beyzanur16@gmail.com" class="hover:text-slate-300 transition">E-posta</a>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    lucide.createIcons();
-  </script>
 </body>
 </html>

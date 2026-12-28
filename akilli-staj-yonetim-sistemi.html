@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f19">
+  <meta name="description" content="Öğrenci, danışman, firma ve admin rollerini bir araya getiren chatbot destekli Akıllı Staj Yönetim Sistemi.">
+  <title>Akıllı Staj Yönetim Sistemi | Beyzanur Emir</title>
+
+  <link rel="icon" type="image/png" href="assets/logo1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/home.css">
+
+  <script src="assets/js/home.js" defer></script>
+</head>
+
+<body class="inner-body">
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+
+      <a href="index.html" class="navbar__logo" aria-label="Beyzanur Emir ana sayfa">
+        <img src="assets/logo1.png" alt="Beyzanur Emir logosu" width="54" height="54">
+      </a>
+
+      <button class="navbar__toggle" id="menuToggle" type="button"
+              aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="menu">
+        <span class="navbar__bar"></span>
+        <span class="navbar__bar"></span>
+        <span class="navbar__bar"></span>
+      </button>
+
+      <nav class="navbar__menu" id="menu" aria-label="Ana menü">
+        <a href="about.html">Hakkımızda</a>
+        <a href="projects.html">Projeler</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="inner-page-main">
+    <article class="project-detail">
+
+      <!-- GERİ DÖN -->
+      <a class="project-back" href="projects.html">
+        ← Tüm projelere dön
+      </a>
+
+      <!-- PROJE BAŞLIĞI VE GÖRSELLER -->
+      <section class="project-hero-grid">
+
+        <!-- SOL: PROJE BİLGİLERİ -->
+        <div class="project-copy">
+
+          <span class="project-eyebrow">
+            FULL STACK DEVELOPMENT · WEB APPLICATION · CHATBOT
+          </span>
+
+          <h1 class="project-title">
+            Akıllı Staj Yönetim Sistemi
+          </h1>
+
+          <p class="project-summary">
+            Akıllı Staj Yönetim Sistemi, üniversitelerdeki staj başvuru,
+            belge takibi ve onay süreçlerini dijital ortamda yönetmeyi
+            amaçlayan rol bazlı bir web uygulamasıdır. Sistem; öğrenci,
+            danışman, firma ve admin olmak üzere dört farklı kullanıcı
+            rolü sunar. Öğrenciler staj başvurularını ve belgelerini
+            sisteme yükleyebilirken, danışmanlar ve firmalar yetkileri
+            doğrultusunda başvuru ve staj defteri onay süreçlerini
+            yönetebilir. Admin paneli üzerinden kullanıcı sayıları ve
+            sistem istatistikleri takip edilebilir. Entegre chatbot
+            desteği ise kullanıcıların karşılaştıkları sorunlara hızlı
+            yanıtlar sunarak sistem kullanımını kolaylaştırır.
+          </p>
+
+          <div class="project-actions">
+            <a class="project-action project-action--primary" href="projects.html">
+              Diğer Projeler
+            </a>
+          </div>
+
+        </div>
+
+        <!-- SAĞ: PROJE GÖRSELLERİ -->
+        <div class="project-gallery" aria-label="Akıllı Staj Yönetim Sistemi ekran görüntüleri">
+
+          <div class="gallery-viewport">
+            <div class="gallery-track">
+
+              <figure class="gallery-slide">
+                <img
+                  src="assets/images/staj1.png"
+                  alt="Akıllı Staj Yönetim Sistemi birinci ekran görüntüsü">
+              </figure>
+
+              <figure class="gallery-slide">
+                <img
+                  src="assets/images/staj2.png"
+                  alt="Akıllı Staj Yönetim Sistemi ikinci ekran görüntüsü">
+              </figure>
+
+              <figure class="gallery-slide">
+                <img
+                  src="assets/images/staj3.png"
+                  alt="Akıllı Staj Yönetim Sistemi üçüncü ekran görüntüsü">
+              </figure>
+
+              <figure class="gallery-slide">
+                <img
+                  src="assets/images/staj4.png"
+                  alt="Akıllı Staj Yönetim Sistemi dördüncü ekran görüntüsü">
+              </figure>
+
+            </div>
+          </div>
+
+          <div class="gallery-controls">
+
+            <button class="gallery-button" id="galleryPrev"
+                    type="button" aria-label="Önceki görsel">
+              ←
+            </button>
+
+            <span class="gallery-counter" id="galleryCounter" aria-live="polite">
+              1 / 4
+            </span>
+
+            <button class="gallery-button" id="galleryNext"
+                    type="button" aria-label="Sonraki görsel">
+              →
+            </button>
+
+          </div>
+
+          
+
+        </div>
+      </section>
+
+      <!-- ÖNE ÇIKAN ÖZELLİKLER -->
+      <section class="project-panel">
+
+        
+
+        <h2>Öne Çıkan Özellikler</h2>
+
+        <ul class="project-feature-list">
+
+          <li>
+            Öğrenci, danışman, firma ve admin olmak üzere dört farklı
+            kullanıcı rolüne dayalı yetkilendirme yapısı.
+          </li>
+
+          <li>
+            Öğrencilerin staj başvurularını gerçekleştirebilmesi,
+            gerekli belgeleri ve staj defterlerini sisteme yükleyebilmesi.
+          </li>
+
+          <li>
+            Firmaların staj başvurusu yapan öğrencilerin bilgilerini
+            görüntüleyerek başvurulara sistem üzerinden onay verebilmesi.
+          </li>
+
+          <li>
+            Danışmanların öğrenciler tarafından yüklenen staj defterlerini
+            inceleyerek onay süreçlerini yönetebilmesi.
+          </li>
+
+          <li>
+            Staj başvuru belgelerinin hem danışman hem de firma
+            onayından geçtiği değerlendirme süreci.
+          </li>
+
+          <li>
+            Admin paneli üzerinden toplam kullanıcı sayılarının
+            ve genel sistem istatistiklerinin görüntülenebilmesi.
+          </li>
+
+          <li>
+            Entegre chatbot aracılığıyla kullanıcıların sistem
+            kullanımı sırasında karşılaştıkları sorunlara yönelik
+            anlık destek sunulması.
+          </li>
+
+        </ul>
+
+      </section>
+
+      <!-- KULLANILAN TEKNOLOJİLER -->
+      <section class="project-panel">
+
+        <span class="project-panel__label">
+          TEKNOLOJİ ALTYAPISI
+        </span>
+
+        <h2>Kullanılan Teknolojiler</h2>
+
+        <div class="project-techs">
+          <span class="project-tech">React.js</span>
+          <span class="project-tech">JavaScript</span>
+          <span class="project-tech">Node.js</span>
+          <span class="project-tech">OCR</span>
+          <span class="project-tech">MySQL</span>
+          <span class="project-tech">REST API</span>
+          <span class="project-tech">Chatbot</span>
+        </div>
+
+      </section>
+
+      <!-- GITHUB -->
+      <section class="project-github-panel">
+
+        <div>
+          <span class="project-eyebrow">KAYNAK KOD</span>
+
+          <h2>Projeyi GitHub'da İncele</h2>
+
+          <p>
+            Projenin kaynak kodlarına ve geliştirme detaylarına
+            GitHub deposu üzerinden ulaşabilirsiniz.
+          </p>
+        </div>
+
+        <a class="project-action project-action--primary"
+           href="https://github.com/beyzaaemir17/akilli_staj_yonetim_sistemi"
+           target="_blank" rel="noopener noreferrer">
+          GitHub'da Görüntüle
+        </a>
+
+      </section>
+
+      <!-- SAYFA ALT NAVİGASYONU -->
+      <div class="project-detail-nav">
+
+        <a class="project-back" href="projects.html">
+          ← Projeler sayfasına dön
+        </a>
+
+        <a class="project-back" href="index.html">
+          Ana sayfa →
+        </a>
+
+      </div>
+
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <p>© 2026 Beyzanur Emir. Tüm hakları saklıdır.</p>
+
+      <ul class="footer__social">
+
+        <li>
+          <a href="https://github.com/beyzaaemir17"
+             target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.linkedin.com/in/beyzanur-emir-b40b012b3/"
+             target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </li>
+
+        <li>
+          <a href="mailto:emir.beyzanur16@gmail.com">
+            E-posta
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+  </footer>
+
+</body>
+</html>
